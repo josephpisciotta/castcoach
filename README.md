@@ -65,6 +65,10 @@ WoW Forever does not let addons read the combat log, so CastCoach is built on wh
 
 Spell and talent rules for the mage are matched by English names, so the mage-specific advice needs an English client.
 
+## Support
+
+CastCoach is free and stays free. If it helped your casting and you want to say thanks, you can leave a tip on [Ko-fi](https://ko-fi.com/shiotta).
+
 ## Development
 
 ```
