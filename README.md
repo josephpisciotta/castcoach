@@ -101,3 +101,7 @@ The mock client only allows functions, events, enums and widget methods that app
 The addon bundles Source Sans (Adobe, SIL Open Font License 1.1) in `CastCoach/Media`; see `FONT-LICENSE.txt` there. The game loads addon fonts on first use and refuses the request that triggers the load, so `Theme.lua` preloads them and retries.
 
 To add another class, copy the shape of `Data/Mage.lua`, register it with `Advisor:RegisterClass("CLASSFILE", data)`, and list the file in `CastCoach.toc`.
+
+## Licence
+
+CastCoach is free and released under the [MIT licence](LICENSE). The bundled Source Sans font files keep their own licence, the SIL Open Font License 1.1 (`CastCoach/Media/FONT-LICENSE.txt`).
