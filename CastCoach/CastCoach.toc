@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: CastCoach
+## Notes: Casting stats and talent-aware coaching for every class, with a focus on Mage.
+## Author: Joe Pisciotta
+## Version: 1.1.0
+## Category: Combat
+## IconTexture: Interface\AddOns\CastCoach\Media\icon
+## AddonCompartmentFunc: CastCoach_OnAddonCompartmentClick
+## SavedVariables: CastCoachDB
+## SavedVariablesPerCharacter: CastCoachCharDB
+
+Core.lua
+Stats.lua
+Spells.lua
+Talents.lua
+Tracker.lua
+Damage.lua
+Advisor.lua
+Data\Mage.lua
+Theme.lua
+UI.lua
+HUD.lua
